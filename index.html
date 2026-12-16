@@ -133,10 +133,10 @@ function shift(dt,t){
  let c=calendar2027[department]?.[t]?.[m]?.[d-1];
  if(!c)return {code:'—',name:'Fuori calendario',out:true};
  const lm=department==='Officina L/M', pi=department==='Pronto Intervento', prod=department==='Produzione 6 giorni';
- const map={'1':{name:'Mattina',note:lm?(dt.getDay()===0?'':'07:00–15:00'):'06:00–14:00'},'2':{name:'Pomeriggio',note:lm?'':'14:00–22:00'},'3':{name:'Notte',note:'22:00–06:00'},'F':{name:'Ferie'},'R':{name:'Riposo / non previsto'},'L':{name:'Turno L'},'8':{name:'Turno 8'}};
+ const map={'1':{name:'Mattina',note:lm?(dt.getDay()===0?'':'07:00–15:00'):'06:00–14:00'},'2':{name:'Pomeriggio',note:lm?'':'14:00–22:00'},'3':{name:'Notte',note:'22:00–06:00'},'F':{name:'Ferie'},'R':{name:'Riposo'},'L':{name:'Turno L'},'8':{name:'Turno 8'}};
  let v={code:c,...map[c]};
  if(lm&&['8','2'].includes(c))v.alert='Orario da verificare con il reparto: codice originale del PDF.';
- if(pi&&['1','2','3'].includes(c)&&calendar2027['Produzione 6 giorni'][t][m][d-1]!==c)v.alert='Avviamento / manutenzione: verificare mansione, recupero e convocazione (note pag. 18).';
+ if(pi&&['1','2','3'].includes(c)&&calendar2027['Produzione 6 giorni'][t][m][d-1]!==c)v.alert='Avviamento';
  if(prod&&m===1&&d===2&&'123'.includes(c))v.alert='Lavorativo esclusivamente per Mescole (nota pag. 4).';
  if(prod&&m===7&&d===31)v.alert='Mescole: giornata non lavorativa, recuperata il 21 agosto con identica turnazione.';
  if(prod&&m===8&&d===21)v.alert='Mescole: recupero del 31 luglio. Verificare il turno del 31 luglio.';
