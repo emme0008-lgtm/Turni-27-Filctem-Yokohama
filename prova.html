@@ -84,6 +84,20 @@ body{background:#000;color:#fff}
 #registro,#contatti,#info{padding:22px 15px 60px;min-height:calc(100dvh - 110px);overflow:auto}
 @media(max-height:680px){.head{height:68px}.brand-name{font-size:20px}.plant{font-size:20px}#turni{height:calc(100dvh - 78px);gap:7px}.quicklinks{flex-basis:100px}.mainpanel{padding:7px}.shiftrow{padding:5px 0}.signature{font-size:22px}}
 @media print{.head,.quicklinks,.navtop,.signature{display:none!important}#turni{display:none!important}#registro{display:block!important}}
+
+/* Dimensioni schermata principale: priorità a data e turni */
+#turni.active{gap:clamp(7px,1.5dvh,14px)}
+#turni .navtop button{min-height:clamp(49px,8.2dvh,72px);font-size:clamp(15px,4.2vw,25px)}
+#turni .navtop .today{font-size:clamp(17px,4.8vw,28px)}
+#turni .mainpanel{flex:1 1 auto;padding:clamp(9px,2dvh,22px) 8px}
+#turni .mainpanel .datepill{font-size:clamp(22px,6.1vw,38px);height:auto;min-height:0;white-space:normal;overflow:visible;line-height:1.12}
+#turni #department{font-size:clamp(16px,4.5vw,25px)!important;min-height:40px}
+#turni .shiftrow{font-size:clamp(17px,4.8vw,30px)}
+#turni .shiftrow button,#turni .shiftrow strong{height:clamp(56px,10dvh,92px);font-size:clamp(34px,9vw,62px)}
+#turni .quicklinks{flex:0 0 clamp(88px,15dvh,125px);gap:5px}
+#turni .quicklinks button{border-radius:12px;font-size:clamp(11px,3vw,17px);gap:2px;padding:2px;flex-direction:row}
+#turni .quick-icon{font-size:clamp(19px,5vw,30px)}
+@media(max-height:680px){#turni .navtop button{min-height:43px}#turni .mainpanel{padding:5px 8px;gap:4px}#turni .shiftrow button,#turni .shiftrow strong{height:48px}#turni .quicklinks{flex-basis:82px}}
 </style></head><body><main class="app"><header class="head" id="homeHead" role="button" tabindex="0" aria-label="Torna ai turni">
 <div class="brand"><span class="brand-mark">◢</span><span class="brand-name">FILCTEM<br>CGIL</span></div>
 <div class="brand-divider"></div><div class="plant">Yokohama<br>TWS</div></header>
