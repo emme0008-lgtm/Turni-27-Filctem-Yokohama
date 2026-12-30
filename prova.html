@@ -109,6 +109,11 @@ body{background:#000;color:#fff}
 #turni .quicklinks button,#turni .quicklinks a{display:flex;flex-direction:row;align-items:center;justify-content:center;gap:5px;border:2px solid #fff;border-radius:10px;padding:3px 5px;color:white;font-size:clamp(11px,3.2vw,16px);font-weight:900;text-align:center;text-decoration:none;line-height:1.1;min-width:0}
 #turni .quick-icon{font-size:clamp(18px,5vw,25px);flex-shrink:0}
 .pdf-btn{background:linear-gradient(#555,#252525)}
+
+#turni .quicklinks{grid-template-columns:repeat(3,minmax(0,1fr));grid-auto-rows:46px}
+#turni .quicklinks button,#turni .quicklinks a{font-size:clamp(12px,4.1vw,23px);white-space:nowrap;gap:0;padding:2px}
+#turni .quicklinks .quick-icon{display:none}
+.docum-btn{background:linear-gradient(#555,#252525)}
 </style></head><body><main class="app"><header class="head" id="homeHead" role="button" tabindex="0" aria-label="Torna ai turni">
 <div class="brand"><span class="brand-mark">◢</span><span class="brand-name">FILCTEM<br>CGIL</span></div>
 <div class="brand-divider"></div><div class="plant">Yokohama<br>TWS</div></header>
@@ -126,11 +131,12 @@ body{background:#000;color:#fff}
 <div class="shift-time"><span class="clock">◷</span><span id="shiftname">—</span></div><div id="shiftAlert" style="font-size:clamp(11px,3vw,15px);text-align:center;color:#ffe000"></div>
 </div>
 <div class="quicklinks">
-<button data-view="contatti" class="contact-btn"><span class="quick-icon">◉</span><span>Delegati</span></button>
-<button data-view="info" class="info-btn"><span class="quick-icon">ⓘ</span><span>Info CGIL</span></button>
-<a class="pdf-btn" href="calendario-2027.pdf" target="_blank" rel="noopener"><span class="quick-icon">▤</span><span>Calendario PDF</span></a>
-<button data-view="premioView" class="register-btn"><span class="quick-icon">€</span><span>Premio di risultato</span></button>
-<button data-view="registro" class="register-btn"><span class="quick-icon">▦</span><span>Registro personale</span></button>
+<button data-view="contatti" class="contact-btn"><span class="quick-icon">◉</span><span>CONTATTI</span></button>
+<button data-view="info" class="info-btn"><span class="quick-icon">ⓘ</span><span>INFO</span></button>
+<a class="pdf-btn" href="calendario-2027.pdf" target="_blank" rel="noopener"><span class="quick-icon">▤</span><span>CALEND. 27</span></a>
+<button data-view="premioView" class="register-btn"><span class="quick-icon">€</span><span>PREMIO</span></button>
+<button data-view="registro" class="register-btn"><span class="quick-icon">▦</span><span>REGISTRO</span></button>
+<a class="docum-btn" href="https://drive.google.com/drive/folders/19otlbQ8MZ1kZhUcdt9Be-XF08xLRChqy" target="_blank" rel="noopener"><span class="quick-icon">▣</span><span>DOCUM.</span></a>
 </div>
 <div class="signature" aria-label="Firma M">𝓜</div>
 <p class="calendar-limit" id="calendarLimit" hidden>Calendario disponibile: ottobre–dicembre 2026 (A–D, versione precedente) e anno 2027.</p>
